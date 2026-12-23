@@ -15,7 +15,7 @@ const BUSINESS = {
   ],
   faqs: [
     ['Do you work on commercial and domestic properties?', 'Yes. Commercial work is our main focus, alongside domestic plumbing and boiler services. Call to discuss the work you need.'],
-    ['Which areas do you cover?', 'We are based in Maidstone and work across London and the South of England. We also travel nationwide for projects.'],
+    ['Do you cover my area?', 'We are based in Maidstone and work across London and the South of England. We also travel nationwide for projects. Call 07451 296165 to see if we cover your area.'],
     ['Can you help with new and existing sites?', 'Yes. Gas and water services for new and existing sites are a particular focus, including installation, testing and commissioning.'],
     ['What should I include in an enquiry?', 'Tell us the site location, whether it is commercial or domestic, the service required and any relevant project details. Call or prepare an email using the form below.']
   ]

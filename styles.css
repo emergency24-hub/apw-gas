@@ -10,3 +10,23 @@ header:focus-within{transform:translateY(0)}
 nav a,.text-link,.back,.contact-email,footer a:not(:has(img)){text-decoration:none;background-image:linear-gradient(var(--blue),var(--blue));background-repeat:no-repeat;background-position:left bottom;background-size:0 3px;padding-bottom:5px;transition:background-size .22s ease,color .22s ease}
 nav a:hover,nav a:focus-visible,.text-link:hover,.text-link:focus-visible,.back:hover,.back:focus-visible,.contact-email:hover,.contact-email:focus-visible,footer a:not(:has(img)):hover,footer a:not(:has(img)):focus-visible{background-size:100% 3px}
 @media(prefers-reduced-motion:reduce){header,nav a,.text-link,.back,.contact-email,footer a{transition:none!important}}
+
+/* Call to check your area */
+.hero-location strong{display:inline-block;margin-top:6px;color:#fff;font-size:15px}
+
+/* Cookies box (built in tracking.js) */
+.cookie{position:fixed;right:24px;bottom:24px;z-index:9;width:min(400px,calc(100% - 48px));background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:3px;padding:20px;box-shadow:0 14px 34px rgba(9,25,40,.28)}
+.cookie:focus{outline:none}
+.cookie p{margin:0;font-size:14px;line-height:1.55;color:#526b7d}
+.cookie strong{display:block;color:var(--ink);font-size:16px;margin-bottom:3px}
+.cookie a{color:var(--navy);font-weight:600}
+.cookie-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.cookie-btns button{min-height:44px;border:0;border-radius:3px;background:#dce8f0;color:var(--navy);font-size:14px;font-weight:600;cursor:pointer;transition:background .2s}
+.cookie-btns button:hover{background:#c6d9e6}
+.cookie-link{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+@media(max-width:760px){.cookie{right:12px;bottom:12px;width:calc(100% - 24px);padding:15px 16px}}
+
+/* Cookies and data page */
+.info{min-height:55vh}
+.info h1{font-size:clamp(34px,4vw,56px)}
+.info p{max-width:680px;font-size:17px}
